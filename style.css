@@ -718,3 +718,20 @@ dialog::backdrop { background: #02050bb8; backdrop-filter: blur(9px) saturate(.8
 @media (max-width: 480px) {
   .award-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.recent-block{scroll-margin-top:var(--header-height);padding-bottom:clamp(54px,8vw,120px)}
+#selected{padding:clamp(50px,7vw,100px) var(--panel-padding)}
+.recent-grid,.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
+.recent{align-self:start;font:inherit;color:inherit}
+.still{display:block;position:relative;overflow:hidden;border-radius:5px;background:#101722}
+.still img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.still span{position:absolute;bottom:14px;left:14px;font-size:12px;padding:7px 12px;background:#07101acc;color:white;border-radius:3px}
+#films strong{font-size:clamp(16px,1.5vw,24px)}
+dialog:has(.film-new){width:min(94%,1060px)}
+.dialog-bar{z-index:5}
+.film-new{display:block;background:#050609;width:100%;max-height:68dvh;margin-top:12px}
+.plates{gap:12px;margin-top:14px;align-items:center}
+.plates img{width:100%;height:auto;display:block;cursor:zoom-in}
+@media(min-width:1000px){#films .recent-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.recent-grid{grid-template-columns:100%;gap:20px}.plates{gap:6px}nav{gap:11px;font-size:12px}.still span{left:10px;bottom:10px}}
+@media(prefers-reduced-motion:no-preference){.still img{transition:transform .65s}.recent:hover img{transform:scale(1.035)}}
+.recent-grid .project.recent{grid-column:auto}.recent-grid .recent .still img{aspect-ratio:16/9}#reel{scroll-margin-top:var(--header-height)}

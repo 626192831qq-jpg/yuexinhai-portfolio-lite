@@ -400,3 +400,7 @@ window.addEventListener("keydown", stopWheelScroll);
 window.addEventListener("hashchange", stopWheelScroll);
 window.addEventListener("pagehide", stopWheelScroll);
 motionPreference.addEventListener("change", stopWheelScroll);
+caseContent.addEventListener("play",event=>{
+  caseContent.querySelectorAll("video").forEach(v=>{if(v!==event.target)v.pause()})
+},true)
+caseDialog.addEventListener("close",()=>caseContent.replaceChildren())
